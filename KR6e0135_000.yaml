@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6e0135/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 註華嚴同教一乘策
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1016.xml
+    old_id: X58n1016
+hash: sha256:c6b4dd0695802f1b721509d1bc332d8b6e369d221b0edad72a0fb78c60ed8e29

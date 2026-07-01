@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6e0135/X/v1
+canonical_location: https://kanripo.org/bkk/KR6e0135/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 註華嚴同教一乘策
+  identifiers:
+    krp: KR6e0135
+    cbeta: X58n1016
+    cbeta_old_id: X58n1016
+    authorityid: CA0004152
+    json_key: X1016
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1016.xml
+    old_id: X58n1016
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0135_000-X.yaml, hash: 'sha256:c6b4dd0695802f1b721509d1bc332d8b6e369d221b0edad72a0fb78c60ed8e29'}
+  - {seq: 1, filename: KR6e0135_001-X.yaml, hash: 'sha256:0897e81b7fd55e2d2087ac7689ed9e4d104d377f4db51869df61ef24144c0fb7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0135_000-X.markers.yaml, hash: 'sha256:cb1b464fe9bab6830368e94c9247b494b5747fdc38e571f38b78dd9b30a515a9'}
+  - {seq: 1, role: markers, filename: assets/KR6e0135_001-X.markers.yaml, hash: 'sha256:86e819144698984c07d7903161d0df921b3453171b81a7849a826df205e3dc40'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0135_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 8791
+  label: 註華嚴同教一乘策一卷并序
+  type: juan
+  level: 1
+hash: sha256:0031e9d8d1601d2a93cf97b7397167839044fe8a2263a5f831c7f3d95cd8f039
