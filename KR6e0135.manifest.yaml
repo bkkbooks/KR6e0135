@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0135_000.yaml, hash: 'sha256:c6b4dd0695802f1b721509d1bc332d8b6e369d221b0edad72a0fb78c60ed8e29'}
-  - {seq: 1, filename: KR6e0135_001.yaml, hash: 'sha256:0c57a959891ea30dfbee419c9fa370ccf859f1dffb54bc6dc08226d8cb61da4a'}
+  - {seq: 1, filename: KR6e0135_001.yaml, hash: 'sha256:0897e81b7fd55e2d2087ac7689ed9e4d104d377f4db51869df61ef24144c0fb7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0135_001.markers.yaml, hash: 'sha256:2e682e322bc82e3ea22bb8c8d59a49b4bd322cd20c9c8b6524847e2ca1f28f21'}
+  - {seq: 0, role: markers, filename: assets/KR6e0135_000.markers.yaml, hash: 'sha256:74bc7a60f564d86e69308046ebd7b366a16e24dd24c6450b4f3ee151a2ab09a0'}
+  - {seq: 1, role: markers, filename: assets/KR6e0135_001.markers.yaml, hash: 'sha256:a294607146192458d69a63960460e00c9690dca081222f4481a68156ff312596'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 註華嚴同教一乘策一卷并序
   type: juan
   level: 1
-hash: sha256:761a074d0ceb3ff965044eea7a2675b058aab98846990ccdafe28551d0ddb58b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:49c2114d810b62354098cff6e6e72a18f3e4b2e2e06fe84040079d373d3c690a
