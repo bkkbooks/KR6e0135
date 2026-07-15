@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0135/v1
 canonical_location: https://kanripo.org/bkk/KR6e0135/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 註華嚴同教一乘策
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0135_000.yaml, hash: 'sha256:c6b4dd0695802f1b721509d1bc332d8b6e369d221b0edad72a0fb78c60ed8e29'}
-  - {seq: 1, filename: KR6e0135_001.yaml, hash: 'sha256:0897e81b7fd55e2d2087ac7689ed9e4d104d377f4db51869df61ef24144c0fb7'}
+  - {seq: 1, filename: KR6e0135_001.yaml, hash: 'sha256:826719956d1aa9a46a62b6c4bb80c5e3e83c5e4224f05eb0c95049fef38b7e65'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6e0135_000.markers.yaml, hash: 'sha256:74bc7a60f564d86e69308046ebd7b366a16e24dd24c6450b4f3ee151a2ab09a0'}
-  - {seq: 1, role: markers, filename: assets/KR6e0135_001.markers.yaml, hash: 'sha256:a294607146192458d69a63960460e00c9690dca081222f4481a68156ff312596'}
+  - {seq: 1, role: markers, filename: assets/KR6e0135_001.markers.yaml, hash: 'sha256:31aaba51eb26222a996304736f5c15aa197ba09d9b97f6418c4baf2963ed9e14'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 註華嚴同教一乘策一卷并序
   type: juan
   level: 1
-hash: sha256:49c2114d810b62354098cff6e6e72a18f3e4b2e2e06fe84040079d373d3c690a
+hash: sha256:4a77081da7bbe4b358fd33b658bc01e4d670b3e375b50226827497192d4fd540
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
